@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Portal & Policy - Zellal Abbas</title>
+    <style>
+        /* Matching the "Unique" color theme from your birthday card */
+        body {
+            background: linear-gradient(135deg, #a2c2e1 0%, #cae1ff 100%);
+            font-family: 'Trebuchet MS', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+            margin: 0;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: #fcfaff;
+            max-width: 700px;
+            padding: 30px;
+            border-radius: 20px;
+            border: 4px dashed #6a5acd;
+            box-shadow: 0 15px 35px rgba(75, 0, 130, 0.2);
+        }
+
+        h1, h2 {
+            color: #4b0082;
+            text-align: center;
+        }
+
+        /* Search Form Styling */
+        .search-section {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #cae1ff;
+        }
+
+        input[type="text"] {
+            padding: 10px;
+            width: 70%;
+            border-radius: 10px;
+            border: 1px solid #6a5acd;
+            outline: none;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #5d3fd3;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #4b0082;
+        }
+
+        /* Policy Styling */
+        .policy-section {
+            color: #2f4f4f;
+            line-height: 1.6;
+        }
+
+        .policy-section p {
+            margin-bottom: 15px;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: #5d3fd3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>DuckDuckGo Search Portal</h1>
+        
+        <div class="search-section">
+            <form action="https://duckduckgo.com/" method="get">
+                <input type="text" name="q" placeholder="What are you looking for?" required>
+                <button type="submit">Search</button>
+            </form>
+        </div>
+
+        <div class="policy-section">
+            <h2>Course Regrade Policy</h2>
+            <p>It must be <span class="highlight">objectively clear</span> that an error was made during grading. Examples of such errors include a grader incorrectly summing points or incorrectly marking something not completed.</p>
+            
+            <p>Grades based on the <span class="highlight">judgment of the grader</span>, except in extremely extenuating circumstances, will not be regraded. In particular, grades for categories like "Site is Visually Appealing" will not be regraded.</p>
+            
+            <p>All regrade requests must be submitted by using the <span class="highlight">form posted on Piazza</span>. Students will have <span class="highlight">one week</span> to submit their regrade request. Requests submitted after this deadline will not be considered.</p>
+            
+            <p>Requests must contain a <span class="highlight">specific explanation of the error</span>, including filenames and line numbers of code, if appropriate.</p>
+        </div>
+    </div>
+
+</body>
+</html>
