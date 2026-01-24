@@ -1,6 +1,5 @@
 /* General Page Styling */
 body {
-    /* Deep Steel Blue to Soft Sky */
     background: linear-gradient(135deg, #a2c2e1 0%, #cae1ff 100%); 
     display: flex;
     justify-content: center;
@@ -12,18 +11,21 @@ body {
 
 /* Card Container */
 .card-container {
-    background-color: #fcfaff; /* Very Light Lavender */
+    background-color: #fcfaff;
     padding: 40px;
     border-radius: 20px;
     box-shadow: 0 15px 35px rgba(75, 0, 130, 0.2); 
     text-align: center;
     max-width: 400px;
-    border: 4px dashed #6a5acd; /* Slate Blue */
+    border: 4px dashed #6a5acd;
+    /* Layering fix to stay in front of balloons */
+    position: relative;
+    z-index: 2;
 }
 
 /* Text Styling */
 .main-title {
-    color: #4b0082; /* Deep Indigo Purple */
+    color: #4b0082;
     font-size: 3rem;
     text-shadow: 2px 2px 0px #fff, 4px 4px 0px rgba(106, 90, 205, 0.3);
     margin-bottom: 10px;
@@ -32,16 +34,16 @@ body {
 .celebrant-name {
     font-weight: bold;
     font-size: 1.5rem;
-    color: #5d3fd3; /* Iris Purple */
+    color: #5d3fd3;
 }
 
 .birth-date {
-    color: #778899; /* Light Slate Gray */
+    color: #778899;
     font-style: italic;
 }
 
 .message {
-    color: #2f4f4f; /* Dark Slate Gray */
+    color: #2f4f4f;
     line-height: 1.6;
 }
 
@@ -50,12 +52,15 @@ body {
     margin-top: 30px;
     display: flex;
     justify-content: center;
+    /* Layering fix to stay behind the card */
+    position: relative;
+    z-index: 1;
 }
 
 .balloon {
     width: 50px;
     height: 70px;
-    background-color: #9370db; /* Medium Purple */
+    background-color: #9370db;
     border-radius: 50%;
     position: relative;
     animation: float 3s ease-in-out infinite;
@@ -68,10 +73,20 @@ body {
     left: 22px;
     border-left: 3px solid transparent;
     border-right: 3px solid transparent;
-    border-top: 10px solid #9370db; /* Match balloon color */
+    border-top: 10px solid #9370db;
 }
 
-/* Keyframe Animation for floating effect */
+/* Variations for natural movement */
+.balloon-slow {
+    animation-duration: 4.5s;
+    animation-delay: 1s;
+}
+
+.balloon-fast {
+    animation-duration: 2.5s;
+    animation-delay: 0.5s;
+}
+
 @keyframes float {
     0% {
         transform: translateY(0px);
