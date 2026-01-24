@@ -1,4 +1,4 @@
-Before coding: The goal of this assignment was to practice core web development skills by building a responsive birthday card and a search portal from scratch. I decided from the start that I would only use AI for the complex CSS animation involving the floating balloons, as I wanted to handle all the structural HTML and layout styling on my own to prove I understood the basics. My main conceptual question for the AI was how to create a "rising" effect that didn't look glitchy or reset abruptly when the animation finished.
+Before coding: The goal of this assignment was to practice core web development skills by building a responsive birthday card and a search portal from scratch. I decided from the start that I would only use Google Gemini AI for the complex CSS animation involving the floating balloons, as I wanted to handle all the structural HTML and layout styling on my own to prove I understood the basics. My main conceptual question for the AI was how to create a "rising" effect that didn't look glitchy or reset abruptly when the animation finished.
 
 During development: Most Useful Prompts:
 
@@ -8,7 +8,7 @@ During development: Most Useful Prompts:
 
 "What is the best way to use z-index to make sure the floating balloons stay behind my birthday card text?"
 
-I also will provide my AI response summary. TThe AI provided a @keyframes block using the transform: translateY() property to move the balloons upward. It also suggested using different animation-duration and animation-delay values for each balloon class to create a randomized, organic feel.
+I also will provide my AI response summary. The AI provided a @keyframes block using the transform: translateY() property to move the balloons upward. It also suggested using different animation-duration and animation-delay values for each balloon class to create a randomized, organic feel.
 
 There was also some modification and troubleshooting. I had to heavily modify the AI's output because the original balloons were moving way too fast and distracting from the actual text on the card. I slowed down the durations and changed the background colors from the AI's generic hex codes to a custom palette that matched my theme. I also had to fix the overflow settings on the body container because the balloons were creating a scrollbar on the side of the page that I didn't want.
 
